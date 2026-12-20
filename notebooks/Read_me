@@ -1,0 +1,3 @@
+This file is for explaining what each files can do:
+sex_PAKDD_TEST.ipynb: the sex robustness check
+German_test_base.ipynb: the base_test for this project, act as an test_ground before going on with other datasets.
